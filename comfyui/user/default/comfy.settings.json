@@ -1,0 +1,7 @@
+{
+    "Comfy.TutorialCompleted": true,
+    "Comfy.Workflow.ShowMissingModelsWarning": false,
+    "Comfy.Queue.ImageFit": "contain",
+    "Comfy.DevMode": true,
+    "Comfy.ModelLibrary.AutoLoadAll": true
+}
